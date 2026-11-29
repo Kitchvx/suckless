@@ -1,0 +1,8 @@
+*.o
+*.orig
+*.rej
+dwm/dwm
+st/st
+slstatus/slstatus
+dmenu/dmenu
+dmenu/stest
